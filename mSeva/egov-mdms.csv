@@ -1,0 +1,8 @@
+Module,Master
+common-masters,uiCommonConstants
+common-masters,wfSlaConfig
+common-masters,TablePaginationOptions
+RAINMAKER-PGR,ServiceDefs
+PropertyTax,Documents
+tenant,tenants
+tenant,citymodule
